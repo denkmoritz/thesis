@@ -1,0 +1,15 @@
+# Local environment (Python 3.13): pipeline, evaluation, figures.
+# Training runs on PALMA in separate environments, see README.
+
+numpy==2.5.0
+scipy==1.18.1
+pandas==3.1.0
+opencv-python==4.13.0.92
+h5py==3.16.0
+motmetrics @ git+https://github.com/cheind/py-motmetrics.git@e5ae766fab03b804f485d7c95ee1809b94d32dcc
+trackeval @ git+https://github.com/JonathonLuiten/TrackEval.git@12c8791b303e0a0b50f753af204249e622d0281a
+
+# figures (notebooks/, plotting/; needs a LaTeX installation for usetex)
+matplotlib==3.11.2
+SciencePlots==2.2.2
+ipykernel==7.4.0

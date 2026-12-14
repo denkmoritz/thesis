@@ -1,0 +1,83 @@
+# Thesis figure style, layered on top of SciencePlots:
+#     plt.style.use(["science", "<path>/thesis.mplstyle"])
+# Only overrides what has to match the thesis (writing/preamble.tex):
+#   KOMA scrreprt, fontsize=11 (= 10.95 pt), Linux Libertine + newtxmath, T1.
+# "science" already provides: inward ticks on all four sides, minor ticks,
+# 0.5 pt axes/ticks, no legend frame, text.usetex: True.
+# Figure size is NOT set here; plotting.new_fig() derives it from \textwidth.
+
+# ---- Fonts --------------------------------------------------------------
+# Text is typeset by LaTeX with the same font packages as the thesis, so
+# figure text is the thesis font itself, not an approximation.
+text.usetex : True
+font.family : serif
+# Same packages and order as preamble.tex (fontenc, libertine, amsmath/amssymb,
+# newtxmath). One line only: mplstyle values cannot span lines.
+text.latex.preamble : \usepackage[T1]{fontenc}\usepackage[semibold]{libertine}\usepackage{amsmath,amssymb}\usepackage[libertine,cmintegrals,bigdelims,varbb]{newtxmath}
+
+# Sizes in pt, matching LaTeX sizes of an 11pt KOMA document:
+# 10.95 = \normalsize (body text), 9 = \footnotesize.
+font.size        : 10.95
+axes.labelsize   : 10.95
+axes.titlesize   : 10.95
+figure.titlesize : 10.95
+xtick.labelsize  : 9
+ytick.labelsize  : 9
+legend.fontsize  : 9
+legend.title_fontsize : 9
+
+# ---- Ticks --------------------------------------------------------------
+# "science" puts ticks on all four sides; keep them only on the bottom and
+# left axes (the axes that carry the labels).
+xtick.top   : False
+ytick.right : False
+xtick.minor.top   : False
+ytick.minor.right : False
+
+# ---- Lines and markers --------------------------------------------------
+# Figures are printed at 1:1 (never scaled in LaTeX), so these are real
+# printed widths. 1 pt data lines next to 0.5 pt axes (from "science").
+lines.linewidth  : 1.0
+# matplotlib's default marker (6 pt) is too large for 3-6 inch figures.
+lines.markersize : 3
+# Short caps on error bars (length in pt).
+errorbar.capsize : 2
+patch.linewidth  : 0.5
+hatch.linewidth  : 0.5
+
+# Grid off by default; switch it on per axis only where reading off values matters.
+axes.grid       : False
+grid.linewidth  : 0.4
+grid.alpha      : 0.5
+
+# Legend: no frame (from "science"), slightly tighter spacing than default.
+legend.handlelength : 1.5
+legend.borderaxespad : 0.4
+
+# ---- Colours ------------------------------------------------------------
+# Paul Tol "bright" (colour-blind safe, prints well):
+# blue, red, green, yellow, cyan, purple, grey.
+axes.prop_cycle : cycler('color', ['4477AA', 'EE6677', '228833', 'CCBB44', '66CCEE', 'AA3377', 'BBBBBB'])
+# Perceptually uniform and colour-blind safe colormap for images/heatmaps.
+image.cmap : viridis
+
+# ---- Layout and saving --------------------------------------------------
+# constrained_layout fits labels inside the requested figure size, so the
+# figure keeps the width new_fig() asked for.
+figure.constrained_layout.use : True
+# Outer padding of constrained_layout, set equal to savefig.pad_inches below,
+# so "tight" removes nothing and the saved PDF is as wide as requested
+# (full = \textwidth). 0.04 in (~3 pt) leaves a small white margin, so the
+# axes frame does not sit on the edge of the file and look cut off.
+figure.constrained_layout.w_pad : 0.04
+figure.constrained_layout.h_pad : 0.04
+# "tight" only trims the outer white margin down to pad_inches.
+# PDF = vector: sharp at any zoom and in print, text stays real text in the
+# thesis font; pdflatex includes it directly.
+savefig.format     : pdf
+savefig.bbox       : tight
+savefig.pad_inches : 0.04
+# 300 dpi: raster parts in PDFs (imshow) and PNG previews.
+savefig.dpi : 300
+# On-screen size in notebooks only; does not affect saved files.
+figure.dpi  : 150

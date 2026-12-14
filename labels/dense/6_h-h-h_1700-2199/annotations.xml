@@ -1,0 +1,984 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>16</id>
+      <name>6_h-h-h_1700-2199</name>
+      <size>500</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-10-28 15:53:09.004952+00:00</created>
+      <updated>2026-10-29 11:40:08.394400+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>499</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>16</id>
+          <start>0</start>
+          <stop>499</stop>
+          <url>http://localhost:8080/api/tasks/16/dataset/export/api/jobs/16</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>django</username>
+        <email></email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>insect</name>
+          <color>#c0c0e0</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>uncertain</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-10-29 11:42:25.439797+00:00</dumped>
+  </meta>
+  <track id="0" label="insect" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="1179.02" ytl="139.09" xbr="1186.30" ybr="149.00" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="1177.91" ytl="144.06" xbr="1185.72" ybr="154.10" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="1176.80" ytl="149.02" xbr="1185.14" ybr="159.20" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="1175.68" ytl="153.99" xbr="1184.56" ybr="164.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="1174.57" ytl="158.95" xbr="1183.98" ybr="169.40" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="1173.46" ytl="163.92" xbr="1183.40" ybr="174.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="6" keyframe="0" outside="0" occluded="0" xtl="1172.31" ytl="170.72" xbr="1181.87" ybr="181.44" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="1171.16" ytl="177.53" xbr="1180.33" ybr="188.38" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="1170.00" ytl="184.33" xbr="1178.80" ybr="195.32" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="1168.85" ytl="191.14" xbr="1177.27" ybr="202.26" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="1167.70" ytl="197.94" xbr="1175.74" ybr="209.20" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="1166.32" ytl="206.66" xbr="1174.36" ybr="217.92" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="1164.94" ytl="215.39" xbr="1172.98" ybr="226.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="1163.57" ytl="224.11" xbr="1171.60" ybr="235.36" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="1162.19" ytl="232.83" xbr="1170.22" ybr="244.09" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="1160.81" ytl="241.55" xbr="1168.85" ybr="252.81" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="1161.07" ytl="253.23" xbr="1169.11" ybr="264.49" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="1161.33" ytl="264.91" xbr="1169.37" ybr="276.17" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="1161.59" ytl="276.59" xbr="1169.63" ybr="287.85" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="19" keyframe="0" outside="0" occluded="0" xtl="1161.85" ytl="288.28" xbr="1169.89" ybr="299.53" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="20" keyframe="1" outside="0" occluded="0" xtl="1162.12" ytl="299.96" xbr="1170.15" ybr="311.21" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="21" keyframe="0" outside="0" occluded="0" xtl="1162.84" ytl="312.96" xbr="1172.19" ybr="324.22" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="22" keyframe="0" outside="0" occluded="0" xtl="1163.55" ytl="325.96" xbr="1174.24" ybr="337.22" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="23" keyframe="0" outside="0" occluded="0" xtl="1164.27" ytl="338.97" xbr="1176.28" ybr="350.22" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="24" keyframe="0" outside="0" occluded="0" xtl="1164.99" ytl="351.97" xbr="1178.32" ybr="363.23" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="25" keyframe="1" outside="0" occluded="0" xtl="1165.71" ytl="364.97" xbr="1180.36" ybr="376.23" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="26" keyframe="0" outside="0" occluded="0" xtl="1170.24" ytl="378.03" xbr="1186.21" ybr="389.29" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="27" keyframe="0" outside="0" occluded="0" xtl="1174.76" ytl="391.08" xbr="1192.06" ybr="402.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="28" keyframe="0" outside="0" occluded="0" xtl="1179.29" ytl="404.14" xbr="1197.90" ybr="415.39" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="29" keyframe="0" outside="0" occluded="0" xtl="1183.82" ytl="417.19" xbr="1203.75" ybr="428.45" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="30" keyframe="1" outside="0" occluded="0" xtl="1188.34" ytl="430.25" xbr="1209.60" ybr="441.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="31" keyframe="0" outside="0" occluded="0" xtl="1195.83" ytl="440.36" xbr="1216.27" ybr="451.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="32" keyframe="0" outside="0" occluded="0" xtl="1203.31" ytl="450.47" xbr="1222.95" ybr="461.73" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="33" keyframe="0" outside="0" occluded="0" xtl="1210.79" ytl="460.59" xbr="1229.62" ybr="471.85" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="34" keyframe="0" outside="0" occluded="0" xtl="1218.28" ytl="470.70" xbr="1236.30" ybr="481.96" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="35" keyframe="1" outside="0" occluded="0" xtl="1225.76" ytl="480.82" xbr="1242.97" ybr="492.07" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="36" keyframe="0" outside="0" occluded="0" xtl="1234.65" ytl="490.59" xbr="1252.46" ybr="501.85" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="37" keyframe="0" outside="0" occluded="0" xtl="1243.55" ytl="500.37" xbr="1261.95" ybr="511.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="38" keyframe="0" outside="0" occluded="0" xtl="1252.44" ytl="510.14" xbr="1271.43" ybr="521.40" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="39" keyframe="0" outside="0" occluded="0" xtl="1261.33" ytl="519.92" xbr="1280.92" ybr="531.17" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="40" keyframe="1" outside="0" occluded="0" xtl="1270.22" ytl="529.69" xbr="1290.41" ybr="540.95" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="41" keyframe="0" outside="0" occluded="0" xtl="1280.80" ytl="538.67" xbr="1300.99" ybr="550.29" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="42" keyframe="0" outside="0" occluded="0" xtl="1291.38" ytl="547.66" xbr="1311.57" ybr="559.63" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="43" keyframe="0" outside="0" occluded="0" xtl="1301.96" ytl="556.64" xbr="1322.15" ybr="568.97" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="44" keyframe="0" outside="0" occluded="0" xtl="1312.54" ytl="565.62" xbr="1332.73" ybr="578.31" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="45" keyframe="1" outside="0" occluded="0" xtl="1323.12" ytl="574.61" xbr="1343.31" ybr="587.65" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="1330.81" ytl="584.24" xbr="1351.00" ybr="597.65" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="47" keyframe="0" outside="0" occluded="0" xtl="1338.51" ytl="593.88" xbr="1358.69" ybr="607.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="48" keyframe="0" outside="0" occluded="0" xtl="1346.20" ytl="603.52" xbr="1366.39" ybr="617.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="49" keyframe="0" outside="0" occluded="0" xtl="1353.90" ytl="613.16" xbr="1374.08" ybr="627.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="50" keyframe="1" outside="0" occluded="0" xtl="1361.59" ytl="622.80" xbr="1381.78" ybr="637.63" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="51" keyframe="0" outside="0" occluded="0" xtl="1364.45" ytl="632.95" xbr="1384.96" ybr="648.21" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="52" keyframe="0" outside="0" occluded="0" xtl="1367.31" ytl="643.09" xbr="1388.14" ybr="658.79" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="53" keyframe="0" outside="0" occluded="0" xtl="1370.18" ytl="653.24" xbr="1391.33" ybr="669.36" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="54" keyframe="0" outside="0" occluded="0" xtl="1373.04" ytl="663.39" xbr="1394.51" ybr="679.94" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="55" keyframe="1" outside="0" occluded="0" xtl="1375.90" ytl="673.54" xbr="1397.69" ybr="690.52" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="56" keyframe="0" outside="0" occluded="0" xtl="1374.22" ytl="684.21" xbr="1396.33" ybr="701.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="57" keyframe="0" outside="0" occluded="0" xtl="1372.54" ytl="694.89" xbr="1394.97" ybr="712.73" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="58" keyframe="1" outside="0" occluded="0" xtl="1370.86" ytl="705.57" xbr="1393.62" ybr="723.84" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="59" keyframe="0" outside="0" occluded="0" xtl="1364.78" ytl="715.97" xbr="1387.86" ybr="734.67" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="60" keyframe="1" outside="0" occluded="0" xtl="1358.70" ytl="726.37" xbr="1382.10" ybr="745.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="61" keyframe="0" outside="0" occluded="0" xtl="1340.44" ytl="737.66" xbr="1369.74" ybr="758.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="62" keyframe="0" outside="0" occluded="0" xtl="1322.17" ytl="748.96" xbr="1357.38" ybr="771.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="63" keyframe="0" outside="0" occluded="0" xtl="1303.91" ytl="760.25" xbr="1345.02" ybr="784.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="64" keyframe="0" outside="0" occluded="0" xtl="1285.64" ytl="771.54" xbr="1332.66" ybr="797.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="65" keyframe="1" outside="0" occluded="0" xtl="1267.38" ytl="782.84" xbr="1320.30" ybr="810.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="66" keyframe="0" outside="0" occluded="0" xtl="1236.97" ytl="798.26" xbr="1295.79" ybr="827.63" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="67" keyframe="1" outside="0" occluded="0" xtl="1206.55" ytl="813.69" xbr="1271.28" ybr="844.77" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="68" keyframe="0" outside="0" occluded="0" xtl="1167.25" ytl="830.76" xbr="1237.89" ybr="863.54" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="69" keyframe="0" outside="0" occluded="0" xtl="1127.95" ytl="847.83" xbr="1204.49" ybr="882.32" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="70" keyframe="1" outside="0" occluded="0" xtl="1088.66" ytl="864.90" xbr="1171.10" ybr="901.10" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="71" keyframe="0" outside="0" occluded="0" xtl="1039.21" ytl="891.04" xbr="1123.30" ybr="929.20" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="72" keyframe="1" outside="0" occluded="0" xtl="989.76" ytl="917.19" xbr="1075.51" ybr="957.31" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="73" keyframe="0" outside="0" occluded="0" xtl="926.31" ytl="947.06" xbr="1013.71" ybr="989.14" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="74" keyframe="0" outside="0" occluded="0" xtl="862.85" ytl="976.94" xbr="951.90" ybr="1020.98" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="75" keyframe="1" outside="0" occluded="0" xtl="799.40" ytl="1006.82" xbr="890.10" ybr="1052.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="76" keyframe="0" outside="0" occluded="0" xtl="713.23" ytl="1043.25" xbr="801.15" ybr="1091.10" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="77" keyframe="1" outside="0" occluded="0" xtl="627.07" ytl="1079.68" xbr="712.20" ybr="1129.38" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="78" keyframe="1" outside="0" occluded="0" xtl="543.69" ytl="1113.30" xbr="632.10" ybr="1162.70" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="79" keyframe="1" outside="0" occluded="0" xtl="456.13" ytl="1140.65" xbr="538.72" ybr="1189.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="80" keyframe="1" outside="0" occluded="0" xtl="368.56" ytl="1168.00" xbr="445.34" ybr="1200.00" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="81" keyframe="1" outside="0" occluded="0" xtl="278.19" ytl="1183.70" xbr="354.97" ybr="1200.00" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="82" keyframe="1" outside="1" occluded="0" xtl="278.19" ytl="1183.70" xbr="354.97" ybr="1200.00" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="102" keyframe="1" outside="0" occluded="0" xtl="0.20" ytl="575.80" xbr="64.07" ybr="690.79" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="103" keyframe="1" outside="0" occluded="0" xtl="20.00" ytl="549.88" xbr="270.70" ybr="687.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="104" keyframe="0" outside="0" occluded="0" xtl="138.89" ytl="523.97" xbr="373.30" ybr="684.13" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="105" keyframe="1" outside="0" occluded="0" xtl="257.77" ytl="498.05" xbr="475.90" ybr="680.80" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="106" keyframe="0" outside="0" occluded="0" xtl="341.70" ytl="509.37" xbr="613.18" ybr="687.09" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="107" keyframe="0" outside="0" occluded="0" xtl="425.64" ytl="520.68" xbr="750.45" ybr="693.39" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="108" keyframe="0" outside="0" occluded="0" xtl="509.57" ytl="531.99" xbr="887.73" ybr="699.69" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="109" keyframe="1" outside="0" occluded="0" xtl="593.50" ytl="543.31" xbr="1025.00" ybr="705.99" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="110" keyframe="1" outside="0" occluded="0" xtl="816.60" ytl="552.50" xbr="1040.30" ybr="722.00" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="111" keyframe="1" outside="0" occluded="0" xtl="919.62" ytl="586.24" xbr="1143.32" ybr="755.74" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="112" keyframe="1" outside="0" occluded="0" xtl="971.40" ytl="643.94" xbr="1338.30" ybr="806.86" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="113" keyframe="0" outside="0" occluded="0" xtl="1104.64" ytl="701.64" xbr="1414.21" ybr="857.99" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="114" keyframe="0" outside="0" occluded="0" xtl="1237.87" ytl="759.34" xbr="1490.13" ybr="909.11" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="115" keyframe="1" outside="0" occluded="0" xtl="1371.10" ytl="817.04" xbr="1566.04" ybr="960.23" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="116" keyframe="0" outside="0" occluded="0" xtl="1466.40" ytl="883.21" xbr="1654.14" ybr="1019.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="117" keyframe="0" outside="0" occluded="0" xtl="1561.70" ytl="949.37" xbr="1742.25" ybr="1079.41" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="118" keyframe="0" outside="0" occluded="0" xtl="1657.00" ytl="1015.54" xbr="1830.36" ybr="1138.99" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="119" keyframe="1" outside="0" occluded="0" xtl="1752.30" ytl="1081.70" xbr="1918.47" ybr="1198.58" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="120" keyframe="1" outside="1" occluded="0" xtl="1752.30" ytl="1081.70" xbr="1918.47" ybr="1198.58" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+  </track>
+  <track id="1" label="insect" source="manual">
+    <box frame="35" keyframe="1" outside="0" occluded="0" xtl="943.69" ytl="478.08" xbr="953.43" ybr="492.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="36" keyframe="0" outside="0" occluded="0" xtl="943.29" ytl="478.71" xbr="953.02" ybr="492.72" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="37" keyframe="0" outside="0" occluded="0" xtl="942.89" ytl="479.35" xbr="952.62" ybr="493.11" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="38" keyframe="0" outside="0" occluded="0" xtl="942.49" ytl="479.98" xbr="952.22" ybr="493.49" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="39" keyframe="0" outside="0" occluded="0" xtl="942.08" ytl="480.62" xbr="951.82" ybr="493.88" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="40" keyframe="0" outside="0" occluded="0" xtl="941.68" ytl="481.25" xbr="951.41" ybr="494.27" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="41" keyframe="0" outside="0" occluded="0" xtl="941.28" ytl="481.89" xbr="951.01" ybr="494.65" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="42" keyframe="0" outside="0" occluded="0" xtl="940.88" ytl="482.52" xbr="950.61" ybr="495.04" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="43" keyframe="0" outside="0" occluded="0" xtl="940.47" ytl="483.16" xbr="950.21" ybr="495.42" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="44" keyframe="0" outside="0" occluded="0" xtl="940.07" ytl="483.79" xbr="949.80" ybr="495.81" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="45" keyframe="1" outside="0" occluded="0" xtl="939.67" ytl="484.43" xbr="949.40" ybr="496.19" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="940.29" ytl="484.57" xbr="950.02" ybr="496.33" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="47" keyframe="0" outside="0" occluded="0" xtl="940.91" ytl="484.71" xbr="950.64" ybr="496.47" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="48" keyframe="0" outside="0" occluded="0" xtl="941.53" ytl="484.85" xbr="951.26" ybr="496.61" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="49" keyframe="0" outside="0" occluded="0" xtl="942.15" ytl="484.99" xbr="951.88" ybr="496.75" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="50" keyframe="1" outside="0" occluded="0" xtl="942.77" ytl="485.13" xbr="952.50" ybr="496.89" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="51" keyframe="0" outside="0" occluded="0" xtl="943.07" ytl="485.38" xbr="952.80" ybr="497.14" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="52" keyframe="0" outside="0" occluded="0" xtl="943.37" ytl="485.63" xbr="953.10" ybr="497.39" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="53" keyframe="0" outside="0" occluded="0" xtl="943.67" ytl="485.88" xbr="953.40" ybr="497.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="54" keyframe="1" outside="0" occluded="0" xtl="943.97" ytl="486.13" xbr="953.70" ybr="497.89" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="55" keyframe="1" outside="1" occluded="0" xtl="943.97" ytl="486.13" xbr="953.70" ybr="497.89" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+  </track>
+  <track id="2" label="insect" source="manual">
+    <box frame="35" keyframe="1" outside="0" occluded="0" xtl="1881.20" ytl="761.08" xbr="1890.73" ybr="768.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="36" keyframe="0" outside="0" occluded="0" xtl="1878.79" ytl="759.07" xbr="1888.42" ybr="766.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="37" keyframe="0" outside="0" occluded="0" xtl="1876.37" ytl="757.05" xbr="1886.11" ybr="764.71" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="38" keyframe="0" outside="0" occluded="0" xtl="1873.96" ytl="755.03" xbr="1883.80" ybr="762.91" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="39" keyframe="0" outside="0" occluded="0" xtl="1871.54" ytl="753.01" xbr="1881.49" ybr="761.11" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="40" keyframe="0" outside="0" occluded="0" xtl="1869.13" ytl="750.99" xbr="1879.18" ybr="759.31" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="41" keyframe="0" outside="0" occluded="0" xtl="1866.71" ytl="748.97" xbr="1876.87" ybr="757.51" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="42" keyframe="0" outside="0" occluded="0" xtl="1864.30" ytl="746.96" xbr="1874.56" ybr="755.71" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="43" keyframe="0" outside="0" occluded="0" xtl="1861.88" ytl="744.94" xbr="1872.24" ybr="753.92" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="44" keyframe="0" outside="0" occluded="0" xtl="1859.47" ytl="742.92" xbr="1869.93" ybr="752.12" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="45" keyframe="1" outside="0" occluded="0" xtl="1857.05" ytl="740.90" xbr="1867.62" ybr="750.32" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="46" keyframe="0" outside="0" occluded="0" xtl="1853.73" ytl="738.75" xbr="1864.35" ybr="748.27" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="47" keyframe="0" outside="0" occluded="0" xtl="1850.41" ytl="736.61" xbr="1861.07" ybr="746.22" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="48" keyframe="0" outside="0" occluded="0" xtl="1847.09" ytl="734.46" xbr="1857.80" ybr="744.17" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="49" keyframe="0" outside="0" occluded="0" xtl="1843.77" ytl="732.31" xbr="1854.52" ybr="742.13" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="50" keyframe="0" outside="0" occluded="0" xtl="1840.44" ytl="730.17" xbr="1851.25" ybr="740.08" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="51" keyframe="0" outside="0" occluded="0" xtl="1837.12" ytl="728.02" xbr="1847.98" ybr="738.03" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="52" keyframe="0" outside="0" occluded="0" xtl="1833.80" ytl="725.87" xbr="1844.70" ybr="735.98" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="53" keyframe="0" outside="0" occluded="0" xtl="1830.48" ytl="723.72" xbr="1841.43" ybr="733.93" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="54" keyframe="0" outside="0" occluded="0" xtl="1827.15" ytl="721.58" xbr="1838.15" ybr="731.88" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="55" keyframe="1" outside="0" occluded="0" xtl="1823.83" ytl="719.43" xbr="1834.88" ybr="729.84" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="56" keyframe="0" outside="0" occluded="0" xtl="1821.64" ytl="718.47" xbr="1832.29" ybr="728.32" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="57" keyframe="0" outside="0" occluded="0" xtl="1819.45" ytl="717.50" xbr="1829.70" ybr="726.80" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="58" keyframe="0" outside="0" occluded="0" xtl="1817.26" ytl="716.54" xbr="1827.12" ybr="725.28" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="59" keyframe="0" outside="0" occluded="0" xtl="1815.06" ytl="715.58" xbr="1824.53" ybr="723.75" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="60" keyframe="0" outside="0" occluded="0" xtl="1812.87" ytl="714.61" xbr="1821.94" ybr="722.23" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="61" keyframe="0" outside="0" occluded="0" xtl="1810.68" ytl="713.65" xbr="1819.36" ybr="720.71" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="62" keyframe="0" outside="0" occluded="0" xtl="1808.49" ytl="712.69" xbr="1816.77" ybr="719.19" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="63" keyframe="0" outside="0" occluded="0" xtl="1806.30" ytl="711.72" xbr="1814.19" ybr="717.67" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="64" keyframe="0" outside="0" occluded="0" xtl="1804.11" ytl="710.76" xbr="1811.60" ybr="716.15" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="65" keyframe="1" outside="0" occluded="0" xtl="1801.91" ytl="709.80" xbr="1809.01" ybr="714.63" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="66" keyframe="0" outside="0" occluded="0" xtl="1799.33" ytl="708.62" xbr="1806.43" ybr="713.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="67" keyframe="0" outside="0" occluded="0" xtl="1796.75" ytl="707.44" xbr="1803.85" ybr="712.28" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="68" keyframe="0" outside="0" occluded="0" xtl="1794.16" ytl="706.26" xbr="1801.26" ybr="711.10" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="69" keyframe="0" outside="0" occluded="0" xtl="1791.58" ytl="705.09" xbr="1798.68" ybr="709.92" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="70" keyframe="0" outside="0" occluded="0" xtl="1789.00" ytl="703.91" xbr="1796.10" ybr="708.75" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="71" keyframe="0" outside="0" occluded="0" xtl="1786.42" ytl="702.73" xbr="1793.52" ybr="707.57" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="72" keyframe="0" outside="0" occluded="0" xtl="1783.83" ytl="701.56" xbr="1790.93" ybr="706.39" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="73" keyframe="0" outside="0" occluded="0" xtl="1781.25" ytl="700.38" xbr="1788.35" ybr="705.22" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="74" keyframe="0" outside="0" occluded="0" xtl="1778.67" ytl="699.20" xbr="1785.77" ybr="704.04" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="75" keyframe="1" outside="0" occluded="0" xtl="1776.08" ytl="698.02" xbr="1783.18" ybr="702.86" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="76" keyframe="0" outside="0" occluded="0" xtl="1773.54" ytl="696.96" xbr="1780.64" ybr="701.80" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="77" keyframe="0" outside="0" occluded="0" xtl="1770.99" ytl="695.90" xbr="1778.09" ybr="700.74" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="78" keyframe="0" outside="0" occluded="0" xtl="1768.45" ytl="694.85" xbr="1775.55" ybr="699.68" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="79" keyframe="0" outside="0" occluded="0" xtl="1765.90" ytl="693.79" xbr="1773.00" ybr="698.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="80" keyframe="1" outside="0" occluded="0" xtl="1763.36" ytl="692.73" xbr="1770.46" ybr="697.56" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="81" keyframe="0" outside="0" occluded="0" xtl="1761.36" ytl="692.27" xbr="1768.46" ybr="697.10" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="82" keyframe="0" outside="0" occluded="0" xtl="1759.37" ytl="691.81" xbr="1766.47" ybr="696.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="83" keyframe="0" outside="0" occluded="0" xtl="1757.37" ytl="691.35" xbr="1764.47" ybr="696.18" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="84" keyframe="0" outside="0" occluded="0" xtl="1755.38" ytl="690.88" xbr="1762.48" ybr="695.72" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="85" keyframe="1" outside="0" occluded="0" xtl="1753.38" ytl="690.42" xbr="1760.48" ybr="695.26" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="86" keyframe="0" outside="0" occluded="0" xtl="1751.94" ytl="690.52" xbr="1759.04" ybr="695.36" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="87" keyframe="0" outside="0" occluded="0" xtl="1750.49" ytl="690.62" xbr="1757.59" ybr="695.45" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="88" keyframe="0" outside="0" occluded="0" xtl="1749.05" ytl="690.71" xbr="1756.15" ybr="695.55" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="89" keyframe="0" outside="0" occluded="0" xtl="1747.60" ytl="690.81" xbr="1754.70" ybr="695.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="90" keyframe="1" outside="0" occluded="0" xtl="1746.16" ytl="690.90" xbr="1753.26" ybr="695.74" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="91" keyframe="0" outside="0" occluded="0" xtl="1744.86" ytl="691.65" xbr="1751.96" ybr="696.48" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="92" keyframe="0" outside="0" occluded="0" xtl="1743.57" ytl="692.39" xbr="1750.67" ybr="697.23" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="93" keyframe="0" outside="0" occluded="0" xtl="1742.27" ytl="693.13" xbr="1749.37" ybr="697.97" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="94" keyframe="0" outside="0" occluded="0" xtl="1740.98" ytl="693.88" xbr="1748.08" ybr="698.72" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="95" keyframe="1" outside="0" occluded="0" xtl="1739.68" ytl="694.62" xbr="1746.78" ybr="699.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="96" keyframe="0" outside="0" occluded="0" xtl="1738.80" ytl="695.70" xbr="1745.90" ybr="700.54" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="97" keyframe="0" outside="0" occluded="0" xtl="1737.91" ytl="696.78" xbr="1745.01" ybr="701.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="98" keyframe="0" outside="0" occluded="0" xtl="1737.03" ytl="697.86" xbr="1744.13" ybr="702.70" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="99" keyframe="0" outside="0" occluded="0" xtl="1736.14" ytl="698.94" xbr="1743.24" ybr="703.78" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="100" keyframe="1" outside="0" occluded="0" xtl="1735.26" ytl="700.02" xbr="1742.36" ybr="704.86" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="101" keyframe="0" outside="0" occluded="0" xtl="1735.02" ytl="700.50" xbr="1742.12" ybr="705.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="102" keyframe="0" outside="0" occluded="0" xtl="1734.79" ytl="700.98" xbr="1741.89" ybr="705.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="103" keyframe="0" outside="0" occluded="0" xtl="1734.55" ytl="701.46" xbr="1741.65" ybr="706.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="104" keyframe="0" outside="0" occluded="0" xtl="1734.32" ytl="701.94" xbr="1741.42" ybr="706.78" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="105" keyframe="1" outside="0" occluded="0" xtl="1734.08" ytl="702.42" xbr="1741.18" ybr="707.26" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="106" keyframe="0" outside="0" occluded="0" xtl="1734.57" ytl="702.10" xbr="1741.67" ybr="706.94" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="107" keyframe="0" outside="0" occluded="0" xtl="1735.06" ytl="701.78" xbr="1742.16" ybr="706.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="108" keyframe="0" outside="0" occluded="0" xtl="1735.55" ytl="701.46" xbr="1742.65" ybr="706.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="109" keyframe="0" outside="0" occluded="0" xtl="1736.04" ytl="701.14" xbr="1743.14" ybr="705.98" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="110" keyframe="0" outside="0" occluded="0" xtl="1736.53" ytl="700.82" xbr="1743.63" ybr="705.66" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="111" keyframe="0" outside="0" occluded="0" xtl="1737.02" ytl="700.50" xbr="1744.12" ybr="705.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="112" keyframe="0" outside="0" occluded="0" xtl="1737.51" ytl="700.18" xbr="1744.61" ybr="705.02" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="113" keyframe="0" outside="0" occluded="0" xtl="1738.00" ytl="699.86" xbr="1745.10" ybr="704.70" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="114" keyframe="0" outside="0" occluded="0" xtl="1738.49" ytl="699.54" xbr="1745.59" ybr="704.38" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="115" keyframe="1" outside="0" occluded="0" xtl="1738.98" ytl="699.22" xbr="1746.08" ybr="704.06" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="116" keyframe="0" outside="0" occluded="0" xtl="1739.53" ytl="699.15" xbr="1746.63" ybr="703.99" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="117" keyframe="0" outside="0" occluded="0" xtl="1740.08" ytl="699.08" xbr="1747.18" ybr="703.92" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="118" keyframe="0" outside="0" occluded="0" xtl="1740.63" ytl="699.01" xbr="1747.73" ybr="703.85" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="119" keyframe="0" outside="0" occluded="0" xtl="1741.18" ytl="698.94" xbr="1748.28" ybr="703.78" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="120" keyframe="0" outside="0" occluded="0" xtl="1741.73" ytl="698.88" xbr="1748.83" ybr="703.71" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="121" keyframe="0" outside="0" occluded="0" xtl="1742.28" ytl="698.81" xbr="1749.38" ybr="703.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="122" keyframe="0" outside="0" occluded="0" xtl="1742.83" ytl="698.74" xbr="1749.93" ybr="703.57" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="123" keyframe="0" outside="0" occluded="0" xtl="1743.38" ytl="698.67" xbr="1750.48" ybr="703.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="124" keyframe="0" outside="0" occluded="0" xtl="1743.93" ytl="698.60" xbr="1751.03" ybr="703.43" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="125" keyframe="1" outside="0" occluded="0" xtl="1744.48" ytl="698.53" xbr="1751.58" ybr="703.36" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="126" keyframe="0" outside="0" occluded="0" xtl="1745.84" ytl="699.35" xbr="1752.94" ybr="704.18" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="127" keyframe="0" outside="0" occluded="0" xtl="1747.20" ytl="700.17" xbr="1754.30" ybr="705.00" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="128" keyframe="0" outside="0" occluded="0" xtl="1748.56" ytl="700.99" xbr="1755.66" ybr="705.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="129" keyframe="0" outside="0" occluded="0" xtl="1749.92" ytl="701.81" xbr="1757.02" ybr="706.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="130" keyframe="0" outside="0" occluded="0" xtl="1751.28" ytl="702.63" xbr="1758.38" ybr="707.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="131" keyframe="0" outside="0" occluded="0" xtl="1752.64" ytl="703.45" xbr="1759.74" ybr="708.28" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="132" keyframe="0" outside="0" occluded="0" xtl="1754.00" ytl="704.27" xbr="1761.10" ybr="709.10" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="133" keyframe="0" outside="0" occluded="0" xtl="1755.36" ytl="705.09" xbr="1762.46" ybr="709.92" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="134" keyframe="0" outside="0" occluded="0" xtl="1756.72" ytl="705.91" xbr="1763.82" ybr="710.74" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="135" keyframe="1" outside="0" occluded="0" xtl="1758.08" ytl="706.73" xbr="1765.18" ybr="711.56" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="136" keyframe="0" outside="0" occluded="0" xtl="1760.30" ytl="707.55" xbr="1767.40" ybr="712.38" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="137" keyframe="0" outside="0" occluded="0" xtl="1762.51" ytl="708.37" xbr="1769.61" ybr="713.20" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="138" keyframe="0" outside="0" occluded="0" xtl="1764.73" ytl="709.18" xbr="1771.83" ybr="714.02" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="139" keyframe="0" outside="0" occluded="0" xtl="1766.94" ytl="710.00" xbr="1774.04" ybr="714.84" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="140" keyframe="1" outside="0" occluded="0" xtl="1769.16" ytl="710.82" xbr="1776.26" ybr="715.66" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="141" keyframe="0" outside="0" occluded="0" xtl="1771.92" ytl="711.24" xbr="1779.02" ybr="716.08" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="142" keyframe="0" outside="0" occluded="0" xtl="1774.69" ytl="711.66" xbr="1781.79" ybr="716.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="143" keyframe="0" outside="0" occluded="0" xtl="1777.45" ytl="712.09" xbr="1784.55" ybr="716.92" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="144" keyframe="0" outside="0" occluded="0" xtl="1780.22" ytl="712.51" xbr="1787.32" ybr="717.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="145" keyframe="1" outside="0" occluded="0" xtl="1782.98" ytl="712.93" xbr="1790.08" ybr="717.76" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="146" keyframe="0" outside="0" occluded="0" xtl="1786.10" ytl="713.86" xbr="1793.20" ybr="718.69" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="147" keyframe="0" outside="0" occluded="0" xtl="1789.22" ytl="714.79" xbr="1796.32" ybr="719.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="148" keyframe="0" outside="0" occluded="0" xtl="1792.34" ytl="715.72" xbr="1799.44" ybr="720.55" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="149" keyframe="0" outside="0" occluded="0" xtl="1795.46" ytl="716.65" xbr="1802.56" ybr="721.48" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="150" keyframe="0" outside="0" occluded="0" xtl="1798.58" ytl="717.58" xbr="1805.68" ybr="722.41" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="151" keyframe="0" outside="0" occluded="0" xtl="1801.70" ytl="718.51" xbr="1808.80" ybr="723.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="152" keyframe="0" outside="0" occluded="0" xtl="1804.82" ytl="719.44" xbr="1811.92" ybr="724.27" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="153" keyframe="0" outside="0" occluded="0" xtl="1807.94" ytl="720.37" xbr="1815.04" ybr="725.20" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="154" keyframe="0" outside="0" occluded="0" xtl="1811.06" ytl="721.30" xbr="1818.16" ybr="726.13" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="155" keyframe="1" outside="0" occluded="0" xtl="1814.18" ytl="722.23" xbr="1821.28" ybr="727.06" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="156" keyframe="0" outside="0" occluded="0" xtl="1816.72" ytl="723.71" xbr="1823.82" ybr="728.54" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="157" keyframe="0" outside="0" occluded="0" xtl="1819.26" ytl="725.19" xbr="1826.36" ybr="730.03" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="158" keyframe="0" outside="0" occluded="0" xtl="1821.80" ytl="726.67" xbr="1828.90" ybr="731.51" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="159" keyframe="0" outside="0" occluded="0" xtl="1824.34" ytl="728.16" xbr="1831.44" ybr="732.99" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="160" keyframe="1" outside="0" occluded="0" xtl="1826.88" ytl="729.64" xbr="1833.98" ybr="734.48" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="161" keyframe="0" outside="0" occluded="0" xtl="1829.65" ytl="731.63" xbr="1836.75" ybr="736.47" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="162" keyframe="0" outside="0" occluded="0" xtl="1832.42" ytl="733.63" xbr="1839.52" ybr="738.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="163" keyframe="0" outside="0" occluded="0" xtl="1835.19" ytl="735.62" xbr="1842.30" ybr="740.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="164" keyframe="0" outside="0" occluded="0" xtl="1837.97" ytl="737.62" xbr="1845.07" ybr="742.45" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="165" keyframe="1" outside="0" occluded="0" xtl="1840.74" ytl="739.61" xbr="1847.84" ybr="744.45" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="166" keyframe="0" outside="0" occluded="0" xtl="1843.76" ytl="741.84" xbr="1850.86" ybr="746.68" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="167" keyframe="0" outside="0" occluded="0" xtl="1846.79" ytl="744.07" xbr="1853.89" ybr="748.91" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="168" keyframe="0" outside="0" occluded="0" xtl="1849.81" ytl="746.30" xbr="1856.91" ybr="751.13" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="169" keyframe="0" outside="0" occluded="0" xtl="1852.83" ytl="748.53" xbr="1859.93" ybr="753.36" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="170" keyframe="0" outside="0" occluded="0" xtl="1855.85" ytl="750.75" xbr="1862.95" ybr="755.59" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="171" keyframe="0" outside="0" occluded="0" xtl="1858.87" ytl="752.98" xbr="1865.98" ybr="757.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="172" keyframe="0" outside="0" occluded="0" xtl="1861.90" ytl="755.21" xbr="1869.00" ybr="760.05" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="173" keyframe="0" outside="0" occluded="0" xtl="1864.92" ytl="757.44" xbr="1872.02" ybr="762.27" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="174" keyframe="1" outside="0" occluded="0" xtl="1867.94" ytl="759.67" xbr="1875.04" ybr="764.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="175" keyframe="1" outside="1" occluded="0" xtl="1867.94" ytl="759.67" xbr="1875.04" ybr="764.50" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+  </track>
+  <track id="3" label="insect" source="manual">
+    <box frame="388" keyframe="1" outside="0" occluded="0" xtl="1817.78" ytl="662.40" xbr="1825.08" ybr="668.40" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="389" keyframe="0" outside="0" occluded="0" xtl="1813.20" ytl="660.23" xbr="1820.50" ybr="666.23" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="390" keyframe="0" outside="0" occluded="0" xtl="1808.62" ytl="658.06" xbr="1815.92" ybr="664.06" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="391" keyframe="0" outside="0" occluded="0" xtl="1804.04" ytl="655.89" xbr="1811.34" ybr="661.89" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="392" keyframe="0" outside="0" occluded="0" xtl="1799.46" ytl="653.72" xbr="1806.76" ybr="659.72" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="393" keyframe="0" outside="0" occluded="0" xtl="1794.88" ytl="651.55" xbr="1802.18" ybr="657.55" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="394" keyframe="0" outside="0" occluded="0" xtl="1790.30" ytl="649.38" xbr="1797.60" ybr="655.38" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="395" keyframe="0" outside="0" occluded="0" xtl="1785.72" ytl="647.21" xbr="1793.02" ybr="653.21" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="396" keyframe="0" outside="0" occluded="0" xtl="1781.14" ytl="645.04" xbr="1788.44" ybr="651.04" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="397" keyframe="0" outside="0" occluded="0" xtl="1776.56" ytl="642.87" xbr="1783.86" ybr="648.87" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="398" keyframe="1" outside="0" occluded="0" xtl="1771.98" ytl="640.70" xbr="1779.28" ybr="646.70" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="399" keyframe="0" outside="0" occluded="0" xtl="1766.90" ytl="638.67" xbr="1774.20" ybr="644.67" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="400" keyframe="0" outside="0" occluded="0" xtl="1761.82" ytl="636.64" xbr="1769.12" ybr="642.64" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="401" keyframe="0" outside="0" occluded="0" xtl="1756.74" ytl="634.61" xbr="1764.04" ybr="640.61" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="402" keyframe="0" outside="0" occluded="0" xtl="1751.66" ytl="632.58" xbr="1758.96" ybr="638.58" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="403" keyframe="0" outside="0" occluded="0" xtl="1746.58" ytl="630.55" xbr="1753.88" ybr="636.55" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="404" keyframe="0" outside="0" occluded="0" xtl="1741.50" ytl="628.52" xbr="1748.80" ybr="634.52" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="405" keyframe="0" outside="0" occluded="0" xtl="1736.42" ytl="626.49" xbr="1743.72" ybr="632.49" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="406" keyframe="0" outside="0" occluded="0" xtl="1731.34" ytl="624.46" xbr="1738.64" ybr="630.46" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="407" keyframe="0" outside="0" occluded="0" xtl="1726.26" ytl="622.43" xbr="1733.56" ybr="628.43" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="408" keyframe="1" outside="0" occluded="0" xtl="1721.18" ytl="620.40" xbr="1728.48" ybr="626.40" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="409" keyframe="0" outside="0" occluded="0" xtl="1716.18" ytl="618.19" xbr="1723.48" ybr="624.19" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="410" keyframe="0" outside="0" occluded="0" xtl="1711.18" ytl="615.97" xbr="1718.48" ybr="621.97" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="411" keyframe="0" outside="0" occluded="0" xtl="1706.18" ytl="613.76" xbr="1713.48" ybr="619.76" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="412" keyframe="0" outside="0" occluded="0" xtl="1701.18" ytl="611.55" xbr="1708.48" ybr="617.55" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="413" keyframe="0" outside="0" occluded="0" xtl="1696.18" ytl="609.34" xbr="1703.48" ybr="615.34" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="414" keyframe="0" outside="0" occluded="0" xtl="1691.18" ytl="607.12" xbr="1698.48" ybr="613.12" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="415" keyframe="0" outside="0" occluded="0" xtl="1686.18" ytl="604.91" xbr="1693.48" ybr="610.91" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="416" keyframe="1" outside="0" occluded="0" xtl="1681.18" ytl="602.70" xbr="1688.48" ybr="608.70" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="417" keyframe="1" outside="1" occluded="0" xtl="1681.18" ytl="602.70" xbr="1688.48" ybr="608.70" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+  </track>
+  <track id="4" label="insect" source="manual">
+    <box frame="481" keyframe="1" outside="0" occluded="0" xtl="552.32" ytl="625.48" xbr="561.43" ybr="633.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="482" keyframe="0" outside="0" occluded="0" xtl="567.96" ytl="625.08" xbr="577.07" ybr="633.42" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="483" keyframe="0" outside="0" occluded="0" xtl="583.60" ytl="624.68" xbr="592.71" ybr="633.02" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="484" keyframe="0" outside="0" occluded="0" xtl="599.24" ytl="624.28" xbr="608.35" ybr="632.62" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="485" keyframe="0" outside="0" occluded="0" xtl="614.88" ytl="623.88" xbr="623.99" ybr="632.22" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="486" keyframe="1" outside="0" occluded="0" xtl="630.52" ytl="623.48" xbr="639.63" ybr="631.82" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="487" keyframe="0" outside="0" occluded="0" xtl="641.85" ytl="621.32" xbr="650.97" ybr="629.65" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="488" keyframe="0" outside="0" occluded="0" xtl="653.19" ytl="619.15" xbr="662.31" ybr="627.49" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="489" keyframe="0" outside="0" occluded="0" xtl="664.53" ytl="616.99" xbr="673.65" ybr="625.33" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="490" keyframe="0" outside="0" occluded="0" xtl="675.87" ytl="614.83" xbr="684.98" ybr="623.17" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="491" keyframe="1" outside="0" occluded="0" xtl="687.21" ytl="612.67" xbr="696.32" ybr="621.01" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="492" keyframe="0" outside="0" occluded="0" xtl="694.55" ytl="609.81" xbr="703.66" ybr="618.15" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="493" keyframe="1" outside="0" occluded="0" xtl="701.89" ytl="606.96" xbr="711.00" ybr="615.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+    <box frame="494" keyframe="1" outside="1" occluded="0" xtl="701.89" ytl="606.96" xbr="711.00" ybr="615.30" z_order="0">
+      <attribute name="uncertain">false</attribute>
+    </box>
+  </track>
+</annotations>

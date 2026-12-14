@@ -1,0 +1,17 @@
+# inputs and outputs that are not part of the repository
+data/
+work/
+results/
+labels/rgb/images/
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
